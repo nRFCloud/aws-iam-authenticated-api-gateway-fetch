@@ -35,7 +35,7 @@
     "prepublishOnly": "node --experimental-strip-types ./.npm/compile.ts && npx tsc -P ./.npm/tsconfig.npm.json --outDir ./npm"
   },
   "dependencies": {
-    "@aws-crypto/sha256-js": "^5.2.0",
+    "@aws-crypto/sha256-js": "^6.0.1",
     "@smithy/protocol-http": "^5.6.2",
     "@smithy/signature-v4": "^5.7.5",
     "@smithy/types": "^4.20.0"
